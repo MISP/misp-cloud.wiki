@@ -1,6 +1,6 @@
 # Cloud Security
 
-When utilizing [MISP-Cloud](https://github.com/misp/misp-cloud) one of the general concerns is related to security. The purpose of this document is to explain what goes into the build process of the images and how you can be safe when utilizing the image on your cloud provider.
+When utilizing [MISP-Cloud](https://github.com/misp/misp-cloud) we want to make sure you're following best pratices for security. The purpose of this document is to explain what goes into the build process of the images and how you can be safe when utilizing the image on your cloud provider.
 
 ## Image build
 
