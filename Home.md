@@ -1,6 +1,6 @@
 Welcome to the misp-cloud wiki!
 
-Use the right sidebar to navigate the Wiki. The page will hold some FAQ.
+Use the right sidebar to navigate the Wiki. This page will hold some FAQ.
 
 # FAQ
 
