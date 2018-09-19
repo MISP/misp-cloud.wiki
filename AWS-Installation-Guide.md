@@ -10,7 +10,7 @@ You can also check [aws-builds](https://github.com/misp/misp-cloud/blob/master/a
 
 ![](https://github.com/misp/misp-cloud/blob/master/docs/images/aws2.png)
 
-The images are built to run on a t2.micro instance, which falls under the "Free Tier" option of AWS.
+The images are built to run on a t2.micro instance, which falls under the "Free Tier" option of AWS. You're free to select another instance type.
 
 You can accept the defaults and proceed until **Step 6** where you'll get to configure the firewall rules *(security groups)*: 
 
