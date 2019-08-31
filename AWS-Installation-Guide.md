@@ -2,7 +2,7 @@
 
 Start by launching a new EC2 instance. This can be done via the AWS Management page. After doing that, you'll be presented with the wizard:
 
-![](https://github.com/misp/misp-cloud/blob/master/docs/images/aws1.png)
+![](https://github.com/misp/misp-cloud/blob/master/docs/images/aws1-new.png)
 
 Start by selecting **"Community AMIs"** and search for **MISP-Cloud**. The builds are always created with "MISP" and the creation date. Chose "Select" after finding the MISP image *(the old images are deleted once a more recent image is generated)*.
 
