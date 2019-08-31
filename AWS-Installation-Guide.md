@@ -4,7 +4,7 @@ Start by launching a new EC2 instance. This can be done via the AWS Management p
 
 ![](https://github.com/misp/misp-cloud/blob/master/docs/images/aws1.png)
 
-Start by selecting "Community AMIs" and search for MISP. The builds are always created with "MISP" and the creation date. Chose "Select" after finding the MISP image *(the old images are deleted once a more recent image is generated)*.
+Start by selecting **"Community AMIs"** and search for **MISP-Cloud**. The builds are always created with "MISP" and the creation date. Chose "Select" after finding the MISP image *(the old images are deleted once a more recent image is generated)*.
 
 You can also check [aws-builds](https://github.com/misp/misp-cloud/blob/master/aws-builds) for the latest AMI identifiers and the regions where they are available *(I don't make the images available in all regions, but there's still quite a few to select from)*. 
 
